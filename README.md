@@ -46,4 +46,4 @@ TI hospitalar, indicadores e relatórios.
 
 - 📸 Instagram: [@rdgsolucoestecnologicas](https://www.instagram.com/rdgsolucoestecnologicas)
 - 💼 LinkedIn: [adicione seu link]
-- ✉️ E-mail: [adicione seu e-mail profissional]
+- ✉️ E-mail: rdgsolucoestecnologicas@rdgstech.com.br
