@@ -19,9 +19,12 @@ hospitalar.
 
 ## Experiência
 
-Atuação em processos de acreditação **ONA nível 3** (Hospital Municipal
-Evandro Freire) e **ONA nível 2** (Hospital da Mulher Mariska Ribeiro),
-instituições geridas pelo CEJAM.
+- 🏥 Processos de acreditação **ONA nível 3** (Hospital Municipal
+  Evandro Freire) e **ONA nível 2** (Hospital da Mulher Mariska Ribeiro),
+  instituições geridas pelo CEJAM.
+- 🧩 **Implantação de sistema ERP MV** — parametrização, migração,
+  treinamento e sustentação do sistema de gestão hospitalar.
+
 
 ## Stack
 
